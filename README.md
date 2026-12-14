@@ -10,7 +10,7 @@
   <img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="Bash" title="Bash" height="30"/>
   <img src="https://cdn.simpleicons.org/firebase/FFCA28" alt="Firebase" title="Firebase" height="30"/>
   <img src="https://cdn.simpleicons.org/git/F05032" alt="Git" title="Git" height="30"/>
-  <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" title="GitHub" height="30"/>
+  <img src="https://cdn.simpleicons.org/github/6e7681" alt="GitHub" title="GitHub" height="30"/>
   <img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" title="Linux" height="30"/>
   <img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" title="PostgreSQL" height="30"/>
 </p>
