@@ -1,18 +1,18 @@
 ## Olá 👋! Me chamo Alisson Ricardo Rios 👋
 
 <p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" style="height: 30px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" style="height: 30px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" style="height: 30px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" alt="C#" style="height: 30px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" alt="Terraform" style="height: 30px;"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" style="height: 30px;"/>
-  <img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="Bash" style="height: 30px;"/>
-  <img src="https://cdn.simpleicons.org/firebase/FFCA28" alt="Firebase" style="height: 30px;"/>
-  <img src="https://cdn.simpleicons.org/git/F05032" alt="Git" style="height: 30px;"/>
-  <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" style="height: 30px;"/>
-  <img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" style="height: 30px;"/>
-  <img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" style="height: 30px;"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" title="AWS" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/react/react-original.svg" alt="React" title="React" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/python/python-original.svg" alt="Python" title="Python" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/csharp/csharp-original.svg" alt="C#" title="C#" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/terraform/terraform-original.svg" alt="Terraform" title="Terraform" height="30"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/kubernetes/kubernetes-plain.svg" alt="Kubernetes" title="Kubernetes" height="30"/>
+  <img src="https://cdn.simpleicons.org/gnubash/4EAA25" alt="Bash" title="Bash" height="30"/>
+  <img src="https://cdn.simpleicons.org/firebase/FFCA28" alt="Firebase" title="Firebase" height="30"/>
+  <img src="https://cdn.simpleicons.org/git/F05032" alt="Git" title="Git" height="30"/>
+  <img src="https://cdn.simpleicons.org/github/FFFFFF" alt="GitHub" title="GitHub" height="30"/>
+  <img src="https://cdn.simpleicons.org/linux/FCC624" alt="Linux" title="Linux" height="30"/>
+  <img src="https://cdn.simpleicons.org/postgresql/4169E1" alt="PostgreSQL" title="PostgreSQL" height="30"/>
 </p>
 
 <p align="left">
